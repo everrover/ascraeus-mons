@@ -642,9 +642,13 @@
 | [4096. Simulate Bomb Explosions and Falling Boxes](./dsa/leetcode/JupitersGreatStorm/SimulateBombExplosionsAndFallingBoxes.java) | #array #matrix #simulation #medium |
 | [4098. Minimize the Maximum Value of GCD-Connected Array](./dsa/leetcode/JupitersGreatStorm/MinimizeTheMaximumValueOfGcdConnectedArray.java) | #math #number-theory #greedy #medium |
 | [4099. Minimum Operations to Sort With Locked Indices](./dsa/leetcode/JupitersGreatStorm/MinimumOperationsToSortWithLockedIndices.java) | #array #greedy #divide-and-conquer #merge-sort #medium |
+| [Salesforce OA 1. Distinct Project Cost Pairs With Target Difference](./dsa/leetcode/JupitersGreatStorm/DistinctProjectCostPairsWithTargetDifference.java) | #array #hash-table #counting #easy |
+| [Salesforce OA 2. Minimum Chocolate Weight After D Days](./dsa/leetcode/JupitersGreatStorm/MinimumChocolateWeightAfterDDays.java) | #array #greedy #heap #priority-queue #medium |
+| [Salesforce Interview R1 Q1. Maximum Path Sum in a Tree](./dsa/leetcode/JupitersGreatStorm/MaximumPathSumInATree.java) | #tree #binary-tree #dfs #hard |
+| [Salesforce Interview R1 Q2. Print the Path of the Maximum Path Sum](./dsa/leetcode/JupitersGreatStorm/PrintPathOfMaximumPathSum.java) | #tree #binary-tree #dfs #backtracking #hard |
 | --- | ---                                                                                                               |
 
-DSA Progress: 508/256  [1:2:1::Easier:Medium:Hard ratio]
+DSA Progress: 512/256  [1:2:1::Easier:Medium:Hard ratio]
 
 All problems progress in LeetCode: 949/1600
 
