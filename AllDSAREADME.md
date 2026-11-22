@@ -321,6 +321,7 @@
 | [2094. Finding 3-Digit Even Numbers](./dsa/leetcode/EuropasOceanWorld/Finding3DigitEvenNumbers.java) | #array #hash-table #sorting #enumeration #easy                                                                    |
 | [2097. Valid Arrangement of Pairs](./dsa/leetcode/kuiperBelt/ValidArrangementOfPairs.java) | #depth-first-search #graph #eulerian-circuit #hard                                                                |
 | [2116. Check if a Parentheses String Can Be Valid](./dsa/leetcode/mithrim_montez/CheckIfAParenthesesStringCanBeValid.java) | #string #stack #greedy #medium                                                                                    |
+| [2124. Check if All A's Appears Before All B's](./dsa/leetcode/JupitersGreatStorm/CheckIfAllAsAppearsBeforeAllBs.java) | #string #easy |
 | [2127. Maximum Employees to Be Invited to a Meeting](./dsa/leetcode/VallesMarineris/MaximumEmployeesToBeInvitedToAMeeting.java) | #graph #dfs #cycle #hard                                                                                          |
 | [2140. Solving Questions With Brainpower](./dsa/leetcode/VallesMarineris/SolvingQuestionsWithBrainpower.java) | #array #dynamic-programming #medium                                                                               |
 | [2145. Count the Hidden Sequences](./dsa/leetcode/JupitersGreatStorm/CountHiddenSequences.java) | #array #prefix-sum #medium                                                                                        |
@@ -650,9 +651,9 @@
 | [Salesforce Interview R2 Q1. Better Compression](./dsa/leetcode/JupitersGreatStorm/BetterCompression.java) | #string #hash-table #counting #easy |
 | --- | ---                                                                                                               |
 
-DSA Progress: 514/256  [1:2:1::Easier:Medium:Hard ratio]
+DSA Progress: 515/256  [1:2:1::Easier:Medium:Hard ratio]
 
-All problems progress in LeetCode: 950/1600
+All problems progress in LeetCode: 951/1600
 
 Attempt made to follow Easy:Medium:Hard ratio but focus currently is on hard&tricky problems
 
