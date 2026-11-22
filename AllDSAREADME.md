@@ -646,9 +646,10 @@
 | [Salesforce OA 2. Minimum Chocolate Weight After D Days](./dsa/leetcode/JupitersGreatStorm/MinimumChocolateWeightAfterDDays.java) | #array #greedy #heap #priority-queue #medium |
 | [Salesforce Interview R1 Q1. Maximum Path Sum in a Tree](./dsa/leetcode/JupitersGreatStorm/MaximumPathSumInATree.java) | #tree #binary-tree #dfs #hard |
 | [Salesforce Interview R1 Q2. Print the Path of the Maximum Path Sum](./dsa/leetcode/JupitersGreatStorm/PrintPathOfMaximumPathSum.java) | #tree #binary-tree #dfs #backtracking #hard |
+| [Salesforce Interview R2 Q1. Better Compression](./dsa/leetcode/JupitersGreatStorm/BetterCompression.java) | #string #hash-table #counting #easy |
 | --- | ---                                                                                                               |
 
-DSA Progress: 512/256  [1:2:1::Easier:Medium:Hard ratio]
+DSA Progress: 513/256  [1:2:1::Easier:Medium:Hard ratio]
 
 All problems progress in LeetCode: 949/1600
 
