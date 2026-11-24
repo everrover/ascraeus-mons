@@ -645,6 +645,7 @@
 | [4099. Minimum Operations to Sort With Locked Indices](./dsa/leetcode/JupitersGreatStorm/MinimumOperationsToSortWithLockedIndices.java) | #array #greedy #divide-and-conquer #merge-sort #medium |
 | [4113. Game of Divisible Sums](./dsa/leetcode/JupitersGreatStorm/GameOfDivisibleSums.java) | #array #dynamic-programming #game-theory #medium |
 | [4120. Count Dominant Elements](./dsa/leetcode/JupitersGreatStorm/CountDominantElements.java) | #array #simulation #easy |
+| [4121. Minimum Cost to Make All Array Elements Equal](./dsa/leetcode/JupitersGreatStorm/MinimumCostToMakeAllArrayElementsEqual.java) | #array #greedy #medium |
 | [4123. Minimum Cost to Delete Array](./dsa/leetcode/JupitersGreatStorm/MinimumCostToDeleteArray.java) | #array #greedy #hard |
 | [Salesforce OA 1. Distinct Project Cost Pairs With Target Difference](./dsa/leetcode/JupitersGreatStorm/DistinctProjectCostPairsWithTargetDifference.java) | #array #hash-table #counting #easy |
 | [Salesforce OA 2. Minimum Chocolate Weight After D Days](./dsa/leetcode/JupitersGreatStorm/MinimumChocolateWeightAfterDDays.java) | #array #greedy #heap #priority-queue #medium |
@@ -653,9 +654,9 @@
 | [Salesforce Interview R2 Q1. Better Compression](./dsa/leetcode/JupitersGreatStorm/BetterCompression.java) | #string #hash-table #counting #easy |
 | --- | ---                                                                                                               |
 
-DSA Progress: 517/256  [1:2:1::Easier:Medium:Hard ratio]
+DSA Progress: 518/256  [1:2:1::Easier:Medium:Hard ratio]
 
-All problems progress in LeetCode: 953/1600
+All problems progress in LeetCode: 954/1600
 
 Attempt made to follow Easy:Medium:Hard ratio but focus currently is on hard&tricky problems
 
