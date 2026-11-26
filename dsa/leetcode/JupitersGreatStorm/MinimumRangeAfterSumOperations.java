@@ -9,6 +9,9 @@ import java.util.*;
  * - Do nothing: range = z - x.
  * - Replace z with x + y (only useful when x + y <= z): the triple becomes {x, y, x+y}, whose range is (x+y) - x = y.
  *
+ * Did a small simulation for the reason below. The only time the replacement is useful is when x + y <= z. 
+ * Within one operation, or never.
+ * 
  * Why nothing better exists: all values are positive, so any operation replaces some element with a sum strictly larger than each
  * of the other two. Hence the middle value of the sorted triple never decreases, and after at least one operation the new element
  * is the maximum, so range = (new max) - (min of the two untouched) >= the larger untouched value >= y. Thus the answer is
@@ -23,8 +26,9 @@ class MinimumRangeAfterSumOperations {
     int []ele = new int[]{a,b,c};
     Arrays.sort(ele);
     if(ele[0]+ele[1] <= ele[2]){
-      ele[2] = ele[1]+ele[0];
-      Arrays.sort(ele);
+      // ele[2] = ele[1]+ele[0];
+      // Arrays.sort(ele);
+      return ele[1];
     }
     return ele[2]-ele[0];
   }
@@ -32,6 +36,7 @@ class MinimumRangeAfterSumOperations {
 }
 /**
 a,b,c
+b-c|a-c|a-b
 
 b+c,b,c               a,a+c,c              a,b,a+b
 c|b-c|b               a|c|a-c              a|b|a-b
