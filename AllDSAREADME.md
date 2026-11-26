@@ -644,6 +644,7 @@
 | [4098. Minimize the Maximum Value of GCD-Connected Array](./dsa/leetcode/JupitersGreatStorm/MinimizeTheMaximumValueOfGcdConnectedArray.java) | #math #number-theory #greedy #medium |
 | [4099. Minimum Operations to Sort With Locked Indices](./dsa/leetcode/JupitersGreatStorm/MinimumOperationsToSortWithLockedIndices.java) | #array #greedy #divide-and-conquer #merge-sort #medium |
 | [4113. Game of Divisible Sums](./dsa/leetcode/JupitersGreatStorm/GameOfDivisibleSums.java) | #array #dynamic-programming #game-theory #medium |
+| [4117. Minimum Range After Sum Operations](./dsa/leetcode/JupitersGreatStorm/MinimumRangeAfterSumOperations.java) | #math #sorting #medium |
 | [4120. Count Dominant Elements](./dsa/leetcode/JupitersGreatStorm/CountDominantElements.java) | #array #simulation #easy |
 | [4121. Minimum Cost to Make All Array Elements Equal](./dsa/leetcode/JupitersGreatStorm/MinimumCostToMakeAllArrayElementsEqual.java) | #array #greedy #medium |
 | [4123. Minimum Cost to Delete Array](./dsa/leetcode/JupitersGreatStorm/MinimumCostToDeleteArray.java) | #array #greedy #hard |
@@ -654,9 +655,9 @@
 | [Salesforce Interview R2 Q1. Better Compression](./dsa/leetcode/JupitersGreatStorm/BetterCompression.java) | #string #hash-table #counting #easy |
 | --- | ---                                                                                                               |
 
-DSA Progress: 518/256  [1:2:1::Easier:Medium:Hard ratio]
+DSA Progress: 519/256  [1:2:1::Easier:Medium:Hard ratio]
 
-All problems progress in LeetCode: 954/1600
+All problems progress in LeetCode: 955/1600
 
 Attempt made to follow Easy:Medium:Hard ratio but focus currently is on hard&tricky problems
 
