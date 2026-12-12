@@ -643,6 +643,7 @@
 | [4096. Simulate Bomb Explosions and Falling Boxes](./dsa/leetcode/JupitersGreatStorm/SimulateBombExplosionsAndFallingBoxes.java) | #array #matrix #simulation #medium |
 | [4098. Minimize the Maximum Value of GCD-Connected Array](./dsa/leetcode/JupitersGreatStorm/MinimizeTheMaximumValueOfGcdConnectedArray.java) | #math #number-theory #greedy #medium |
 | [4099. Minimum Operations to Sort With Locked Indices](./dsa/leetcode/JupitersGreatStorm/MinimumOperationsToSortWithLockedIndices.java) | #array #greedy #divide-and-conquer #merge-sort #medium |
+| [4112. Maximize Score After Zeroing Subtrees](./dsa/leetcode/JupitersGreatStorm/MaximizeScoreAfterZeroingSubtrees.java) | #tree #depth-first-search #dynamic-programming #medium |
 | [4113. Game of Divisible Sums](./dsa/leetcode/JupitersGreatStorm/GameOfDivisibleSums.java) | #array #dynamic-programming #game-theory #medium |
 | [4117. Minimum Range After Sum Operations](./dsa/leetcode/JupitersGreatStorm/MinimumRangeAfterSumOperations.java) | #math #sorting #medium |
 | [4120. Count Dominant Elements](./dsa/leetcode/JupitersGreatStorm/CountDominantElements.java) | #array #simulation #easy |
@@ -656,9 +657,9 @@
 | [Salesforce Interview R2 Q1. Better Compression](./dsa/leetcode/JupitersGreatStorm/BetterCompression.java) | #string #hash-table #counting #easy |
 | --- | ---                                                                                                               |
 
-DSA Progress: 520/256  [1:2:1::Easier:Medium:Hard ratio]
+DSA Progress: 521/256  [1:2:1::Easier:Medium:Hard ratio]
 
-All problems progress in LeetCode: 956/1600
+All problems progress in LeetCode: 957/1600
 
 Attempt made to follow Easy:Medium:Hard ratio but focus currently is on hard&tricky problems
 
