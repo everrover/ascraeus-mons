@@ -11,10 +11,10 @@ import java.util.*;
  * contributes its own best, dp[v]. The subtrees are therefore independent, and the order in which
  * nodes are processed is irrelevant.
  * 
- * HAD WE BEEN ALLOWED TO ZERO ANY OF THE SUBTREEs, THE PROBLEM WOULD HAVE BEEN TRIVIAL still: for 
- * op=1, we would attempt to zero either the -ve values at leaves or the smallest positive value at
- *  a non-leaf node. For op=0, we would zero only the -ve values at leaves.
- * 
+ * Follow-up: if a node could zero ANY descendant's subtree (still one pick per node), the problem
+ * is no longer trivial: zeroed subtrees compete for distinct ancestors' picks. See the doc-comment
+ * on maxScoreAnyDescendant below.
+ *
  * - Leaf: dp[u] = score[u].
  * - Non-leaf: start from score[u] + sum of dp[v] over the children. Zeroing child v changes this by
  *   exactly -dp[v], so the best child to zero is the one with the smallest dp[v].
