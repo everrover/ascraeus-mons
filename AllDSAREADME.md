@@ -652,6 +652,7 @@
 | [4123. Minimum Cost to Delete Array](./dsa/leetcode/JupitersGreatStorm/MinimumCostToDeleteArray.java) | #array #greedy #hard |
 | [4125. Find the Mirror Exception](./dsa/leetcode/JupitersGreatStorm/FindTheMirrorException.java) | #array #hash-table #math #easy |
 | [4139. Longest Subsequence With Prime Differences I](./dsa/leetcode/JupitersGreatStorm/LongestSubsequenceWithPrimeDifferencesI.java) | #array #math #number-theory #easy |
+| [4140. Count Pairs With Equal Digit Sum and Index Gap](./dsa/leetcode/JupitersGreatStorm/CountPairsWithEqualDigitSumAndIndexGap.java) | #array #hash-table #math #two-pointers #counting #medium |
 | [4141. Longest Subsequence With Prime Differences II](./dsa/leetcode/JupitersGreatStorm/LongestSubsequenceWithPrimeDifferencesII.java) | #array #math #dynamic-programming #number-theory #sieve #medium |
 | [Salesforce OA 1. Distinct Project Cost Pairs With Target Difference](./dsa/leetcode/JupitersGreatStorm/DistinctProjectCostPairsWithTargetDifference.java) | #array #hash-table #counting #easy |
 | [Salesforce OA 2. Minimum Chocolate Weight After D Days](./dsa/leetcode/JupitersGreatStorm/MinimumChocolateWeightAfterDDays.java) | #array #greedy #heap #priority-queue #medium |
@@ -660,9 +661,9 @@
 | [Salesforce Interview R2 Q1. Better Compression](./dsa/leetcode/JupitersGreatStorm/BetterCompression.java) | #string #hash-table #counting #easy |
 | --- | ---                                                                                                               |
 
-DSA Progress: 524/256  [1:2:1::Easier:Medium:Hard ratio]
+DSA Progress: 525/256  [1:2:1::Easier:Medium:Hard ratio]
 
-All problems progress in LeetCode: 960/1600
+All problems progress in LeetCode: 961/1600
 
 Attempt made to follow Easy:Medium:Hard ratio but focus currently is on hard&tricky problems
 
