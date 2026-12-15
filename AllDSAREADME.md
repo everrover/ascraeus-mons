@@ -650,6 +650,7 @@
 | [4121. Minimum Cost to Make All Array Elements Equal](./dsa/leetcode/JupitersGreatStorm/MinimumCostToMakeAllArrayElementsEqual.java) | #array #greedy #medium |
 | [4122. Earliest Signal Activation Times](./dsa/leetcode/JupitersGreatStorm/EarliestSignalActivationTimes.java) | #graph #heap-priority-queue #shortest-path #simulation #medium |
 | [4123. Minimum Cost to Delete Array](./dsa/leetcode/JupitersGreatStorm/MinimumCostToDeleteArray.java) | #array #greedy #hard |
+| [4125. Find the Mirror Exception](./dsa/leetcode/JupitersGreatStorm/FindTheMirrorException.java) | #array #hash-table #math #easy |
 | [4139. Longest Subsequence With Prime Differences I](./dsa/leetcode/JupitersGreatStorm/LongestSubsequenceWithPrimeDifferencesI.java) | #array #math #number-theory #easy |
 | [4141. Longest Subsequence With Prime Differences II](./dsa/leetcode/JupitersGreatStorm/LongestSubsequenceWithPrimeDifferencesII.java) | #array #math #dynamic-programming #number-theory #sieve #medium |
 | [Salesforce OA 1. Distinct Project Cost Pairs With Target Difference](./dsa/leetcode/JupitersGreatStorm/DistinctProjectCostPairsWithTargetDifference.java) | #array #hash-table #counting #easy |
@@ -659,9 +660,9 @@
 | [Salesforce Interview R2 Q1. Better Compression](./dsa/leetcode/JupitersGreatStorm/BetterCompression.java) | #string #hash-table #counting #easy |
 | --- | ---                                                                                                               |
 
-DSA Progress: 523/256  [1:2:1::Easier:Medium:Hard ratio]
+DSA Progress: 524/256  [1:2:1::Easier:Medium:Hard ratio]
 
-All problems progress in LeetCode: 959/1600
+All problems progress in LeetCode: 960/1600
 
 Attempt made to follow Easy:Medium:Hard ratio but focus currently is on hard&tricky problems
 
