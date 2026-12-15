@@ -651,6 +651,7 @@
 | [4122. Earliest Signal Activation Times](./dsa/leetcode/JupitersGreatStorm/EarliestSignalActivationTimes.java) | #graph #heap-priority-queue #shortest-path #simulation #medium |
 | [4123. Minimum Cost to Delete Array](./dsa/leetcode/JupitersGreatStorm/MinimumCostToDeleteArray.java) | #array #greedy #hard |
 | [4125. Find the Mirror Exception](./dsa/leetcode/JupitersGreatStorm/FindTheMirrorException.java) | #array #hash-table #math #easy |
+| [4136. Minimum Operations to Make Array Palindromic](./dsa/leetcode/JupitersGreatStorm/MinimumOperationsToMakeArrayPalindromic.java) | #array #hash-table #two-pointers #union-find #graph #medium |
 | [4139. Longest Subsequence With Prime Differences I](./dsa/leetcode/JupitersGreatStorm/LongestSubsequenceWithPrimeDifferencesI.java) | #array #math #number-theory #easy |
 | [4140. Count Pairs With Equal Digit Sum and Index Gap](./dsa/leetcode/JupitersGreatStorm/CountPairsWithEqualDigitSumAndIndexGap.java) | #array #hash-table #math #two-pointers #counting #medium |
 | [4141. Longest Subsequence With Prime Differences II](./dsa/leetcode/JupitersGreatStorm/LongestSubsequenceWithPrimeDifferencesII.java) | #array #math #dynamic-programming #number-theory #sieve #medium |
@@ -661,9 +662,9 @@
 | [Salesforce Interview R2 Q1. Better Compression](./dsa/leetcode/JupitersGreatStorm/BetterCompression.java) | #string #hash-table #counting #easy |
 | --- | ---                                                                                                               |
 
-DSA Progress: 525/256  [1:2:1::Easier:Medium:Hard ratio]
+DSA Progress: 526/256  [1:2:1::Easier:Medium:Hard ratio]
 
-All problems progress in LeetCode: 961/1600
+All problems progress in LeetCode: 962/1600
 
 Attempt made to follow Easy:Medium:Hard ratio but focus currently is on hard&tricky problems
 
