@@ -655,6 +655,7 @@
 | [4139. Longest Subsequence With Prime Differences I](./dsa/leetcode/JupitersGreatStorm/LongestSubsequenceWithPrimeDifferencesI.java) | #array #math #number-theory #easy |
 | [4140. Count Pairs With Equal Digit Sum and Index Gap](./dsa/leetcode/JupitersGreatStorm/CountPairsWithEqualDigitSumAndIndexGap.java) | #array #hash-table #math #two-pointers #counting #medium |
 | [4141. Longest Subsequence With Prime Differences II](./dsa/leetcode/JupitersGreatStorm/LongestSubsequenceWithPrimeDifferencesII.java) | #array #math #dynamic-programming #number-theory #sieve #medium |
+| [4142. Smallest Balanced Split Queries](./dsa/leetcode/JupitersGreatStorm/SmallestBalancedSplitQueries.java) | #array #string #hash-table #binary-search #prefix-sum #hard |
 | [Salesforce OA 1. Distinct Project Cost Pairs With Target Difference](./dsa/leetcode/JupitersGreatStorm/DistinctProjectCostPairsWithTargetDifference.java) | #array #hash-table #counting #easy |
 | [Salesforce OA 2. Minimum Chocolate Weight After D Days](./dsa/leetcode/JupitersGreatStorm/MinimumChocolateWeightAfterDDays.java) | #array #greedy #heap #priority-queue #medium |
 | [Salesforce Interview R1 Q1. Maximum Path Sum in a Tree](./dsa/leetcode/JupitersGreatStorm/MaximumPathSumInATree.java) | #tree #binary-tree #dfs #hard |
@@ -662,9 +663,9 @@
 | [Salesforce Interview R2 Q1. Better Compression](./dsa/leetcode/JupitersGreatStorm/BetterCompression.java) | #string #hash-table #counting #easy |
 | --- | ---                                                                                                               |
 
-DSA Progress: 526/256  [1:2:1::Easier:Medium:Hard ratio]
+DSA Progress: 527/256  [1:2:1::Easier:Medium:Hard ratio]
 
-All problems progress in LeetCode: 962/1600
+All problems progress in LeetCode: 963/1600
 
 Attempt made to follow Easy:Medium:Hard ratio but focus currently is on hard&tricky problems
 
