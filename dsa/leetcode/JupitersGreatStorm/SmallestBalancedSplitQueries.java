@@ -16,6 +16,10 @@ import java.util.*;
  *   appears, balance(0) = 0, giving split 0 (the "yz" cases).
  * - A query depends only on its pair (c, d), and there are only 26*27/2 = 351 pairs. Each is answered
  *   once, in O(26 log n), into memo[c][d], so every query is an O(1) lookup.
+ * 
+ * Followup: can we find all valid splits for a query?
+ * Ans: Yes, the contiguous run of valid splits is [lo..hi], where lo is the first i with balance(i) >= 0
+ *  and hi is the last i with balance(i) <= 0. Both can be found by binary search.
  *
  * TC: O(n + 351 · 26 · log n + q) SC: O(1) extra (26x26 table) + O(q) output
  * #array #string #hash-table #binary-search #prefix-sum #hard
